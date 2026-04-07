@@ -1,5 +1,7 @@
 import React from 'react';
 import Image from "next/image";
+import { FaSearch, FaChevronLeft, FaChevronRight} from "react-icons/fa";
+
 
 export default function RoomListUser() {
     return (
@@ -23,7 +25,7 @@ export default function RoomListUser() {
                 <section className="max-w-7xl mx-auto px-6 mb-16">
                     <div className="bg-white dark:bg-slate-900 p-4 md:p-6 rounded-2xl shadow-sm border border-[#c5c5d3]/30 dark:border-slate-800 flex flex-col lg:flex-row items-center gap-4">
                         <div className="relative w-full lg:flex-1">
-                            <span className="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#757682] dark:text-slate-400">search</span>
+                            <span className="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#757682] dark:text-slate-400"><FaSearch /></span>
                             <input
                                 className="w-full pl-12 pr-4 py-4 bg-[#f4f3fa] dark:bg-slate-800/50 border-none rounded-xl focus:ring-2 focus:ring-[#00236f]/20 dark:focus:ring-blue-500/30 text-[#1a1b21] dark:text-white transition-all placeholder:text-[#757682]/60 dark:placeholder:text-slate-500 outline-none"
                                 placeholder="Search by name or keyword..."
@@ -40,7 +42,7 @@ export default function RoomListUser() {
                                     <option>Suite</option>
                                     <option>Penthouse</option>
                                 </select>
-                                <span className="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#757682] dark:text-slate-400">expand_more</span>
+                                {/* <span className="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#757682] dark:text-slate-400">expand_more</span> */}
                             </div>
 
                             <div className="relative w-full md:w-56">
@@ -50,7 +52,7 @@ export default function RoomListUser() {
                                     <option>$500 - $1000</option>
                                     <option>$1000+</option>
                                 </select>
-                                <span className="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#757682] dark:text-slate-400">expand_more</span>
+                                {/* <span className="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#757682] dark:text-slate-400">expand_more</span> */}
                             </div>
 
                             <button className="w-full md:w-auto px-8 py-4 bg-[#00236f] dark:bg-blue-600 text-white font-bold rounded-xl hover:shadow-lg hover:bg-[#1e3a8a] dark:hover:bg-blue-500 transition-all active:scale-95">
@@ -323,7 +325,7 @@ export default function RoomListUser() {
                 <section className="max-w-7xl mx-auto px-6 mt-16 flex justify-center">
                     <nav className="flex items-center space-x-2">
                         <button className="w-10 h-10 flex items-center justify-center rounded-lg border border-[#c5c5d3] dark:border-slate-700 text-[#1a1b21] dark:text-slate-300 hover:bg-[#e9e7ef] dark:hover:bg-slate-800 transition-colors">
-                            <span className="material-symbols-outlined">chevron_left</span>
+                            <span className="material-symbols-outlined"><FaChevronLeft /></span>
                         </button>
                         <button className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#00236f] dark:bg-blue-600 text-white font-bold shadow-md">1</button>
                         <button className="w-10 h-10 flex items-center justify-center rounded-lg text-[#1a1b21] dark:text-slate-300 hover:bg-[#e9e7ef] dark:hover:bg-slate-800 transition-colors">2</button>
@@ -331,7 +333,7 @@ export default function RoomListUser() {
                         <span className="px-2 text-[#757682] dark:text-slate-500">...</span>
                         <button className="w-10 h-10 flex items-center justify-center rounded-lg text-[#1a1b21] dark:text-slate-300 hover:bg-[#e9e7ef] dark:hover:bg-slate-800 transition-colors">12</button>
                         <button className="w-10 h-10 flex items-center justify-center rounded-lg border border-[#c5c5d3] dark:border-slate-700 text-[#1a1b21] dark:text-slate-300 hover:bg-[#e9e7ef] dark:hover:bg-slate-800 transition-colors">
-                            <span className="material-symbols-outlined">chevron_right</span>
+                            <span className="material-symbols-outlined"><FaChevronRight /></span>
                         </button>
                     </nav>
                 </section>
